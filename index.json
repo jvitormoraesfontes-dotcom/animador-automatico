@@ -1,5 +1,12 @@
 [
  {
+  "id": "v20261208021622",
+  "titulo": "O Telescópio",
+  "estilo": "explica3d",
+  "criado": "2026-12-08T02:21:25",
+  "status": "previa"
+ },
+ {
   "id": "v20261208020506",
   "titulo": "O Universo Revelado",
   "estilo": "curio",
